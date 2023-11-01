@@ -4,5 +4,5 @@ Dit is de tijdlijn die ik voor mijn praatplaat heb gemaakt. Het maken van deze t
 
 ![schets praatplaat idee](https://github.com/Ronabundy1/schets-je-ontwikkeling/assets/118179932/46236cb7-3876-46f3-a3d6-801abe5d0faa)
 
-dit van mijn eerste idee hoe mijn praatplaat eruit kan zien.
+dit van mijn eerste idee hoe mijn praatplaat eruit kan zien er wat er allemaal kan staan.
 
